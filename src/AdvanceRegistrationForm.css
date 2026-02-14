@@ -1,0 +1,90 @@
+.title {
+  padding: 0.4em;
+  border-radius: 5px;
+}
+
+.form-outer {
+  background-color: #fdfcfd;
+  width: 500px;
+  padding: 2vw;
+}
+
+h2 {
+  text-align: center;
+}
+
+p {
+  margin: 0%;
+}
+
+.error {
+  margin-top: 0.5em;
+  color: rgb(166, 0, 0);
+  font-size: 0.8em;
+}
+
+.padding {
+  padding: 1em;
+}
+
+.dg {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1rem;
+}
+
+input {
+  border-radius: 5px;
+  border: 1px rgb(145, 145, 145) solid;
+  padding: 0.5em;
+}
+
+label {
+  margin: 0.5em 0;
+}
+
+.basic-info {
+  display: flex;
+  flex-direction: column;
+}
+
+.flex {
+  display: flex;
+}
+
+.password-con,
+.profile-con {
+  display: flex;
+}
+
+.display {
+  display: flex;
+  flex-direction: column;
+}
+
+.role {
+  margin-bottom: 0.7em;
+  padding: 0.5em;
+  border-radius: 5px;
+}
+
+.submit-btn {
+  width: 100%;
+  margin: 1em;
+}
+
+.sub-btn-con {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+@media (max-width: 500px) {
+  .form-outer {
+    width: 100%;
+  }
+
+  .dg {
+    grid-template-columns: 1fr;
+  }
+}
